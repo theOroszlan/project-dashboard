@@ -38,3 +38,10 @@
   width: 4rem;
   width: 4rem;
 }
+
+.search-bar {
+  background-color: #e9e9ee;
+  border: none;
+  font-size: 1rem;
+  padding: var(--space-xs);
+}
