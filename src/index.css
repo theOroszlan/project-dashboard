@@ -201,3 +201,16 @@ header {
   object-fit: cover;
   width: 24px;
 }
+
+/* 
+ * ANNOUNCEMENT
+ */
+
+.announcement:not(:last-child) {
+  border-block-end: 1px solid #ddd;
+  padding-block-end: var(--space-sm);
+}
+
+.announcement > * {
+  margin: 0;
+}
