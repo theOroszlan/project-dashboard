@@ -206,6 +206,19 @@ header {
  * ANNOUNCEMENT
  */
 
+.announcements > h2 {
+  margin: 0;
+}
+
+.announcements-wrapper {
+  display: grid;
+  gap: var(--space-sm);
+
+  background-color: var(--primary);
+  padding: var(--space-sm);
+  border-radius: 0.5rem;
+}
+
 .announcement:not(:last-child) {
   border-block-end: 1px solid #ddd;
   padding-block-end: var(--space-sm);
