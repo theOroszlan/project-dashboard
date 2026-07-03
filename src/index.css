@@ -227,3 +227,22 @@ header {
 .announcement > * {
   margin: 0;
 }
+
+/* 
+ * TRENDING PROJECTS
+ */
+
+.trending-project {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.trending-project > img {
+  width: 2.75rem;
+  height: 2.75rem;
+}
+
+.trending-project-info > * {
+  margin: 0;
+}
