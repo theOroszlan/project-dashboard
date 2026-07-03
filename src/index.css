@@ -232,6 +232,15 @@ header {
  * TRENDING PROJECTS
  */
 
+.trending-wrapper {
+  display: grid;
+  gap: var(--space-sm);
+
+  background-color: var(--primary);
+  padding: var(--space-sm);
+  border-radius: 0.5rem;
+}
+
 .trending-project {
   display: flex;
   align-items: center;
