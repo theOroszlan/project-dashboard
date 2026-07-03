@@ -173,6 +173,21 @@ header {
  *  PROJECTS
  */
 
+.projects-grid {
+  display: grid;
+  gap: var(--space-lg);
+  grid-template-columns: repeat(auto-fill, minmax(min(325px, 100%), 1fr));
+}
+
+.project-title,
+.project-description {
+  margin: 0;
+}
+
+.project-description {
+  margin-block-end: var(--space-sm);
+}
+
 .project-icons {
   display: flex;
   gap: var(--space-lg);
