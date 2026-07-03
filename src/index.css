@@ -50,6 +50,21 @@
   grid-column: span 2;
 }
 
+.project {
+  display: flex;
+  flex-direction: column;
+
+  background-color: var(--primary);
+  padding: var(--space-lg);
+  border-inline-start: 0.5rem solid #f8a202;
+  border-radius: 10px;
+  transition: transform ease 0.3s;
+
+  &:hover {
+    transform: scale(1.02);
+  }
+}
+
 /* =====================
  *  HEADER
   ==========================*/
@@ -152,4 +167,22 @@ header {
   &:active {
     opacity: 0.8;
   }
+}
+
+/* 
+ *  PROJECTS
+ */
+
+.project-icons {
+  display: flex;
+  gap: var(--space-lg);
+
+  align-self: flex-end;
+  margin-block-start: auto;
+  padding-inline: var(--space-sm);
+}
+
+.project-icons > img {
+  object-fit: cover;
+  width: 24px;
 }
