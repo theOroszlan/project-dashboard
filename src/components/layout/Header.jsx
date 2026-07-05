@@ -5,14 +5,28 @@ import Avatar from "../ui/Avatar";
 import MenuIcon from "@mui/icons-material/Menu";
 import NotificationsActiveOutlinedIcon from "@mui/icons-material/NotificationsActiveOutlined";
 
-function Header({ user, query, setQuery, className = "" }) {
+function Header({
+  user,
+  query,
+  setQuery,
+  isSidebarOpen,
+  setIsSidebarOpen,
+  className = "",
+}) {
   if (!user) return null;
-
   const { name, username, image } = user;
+
+  const handleMenuClick = () => {
+    setIsSidebarOpen((prev) => !prev);
+  };
+
   return (
     <header className={className}>
       <div className="search-card">
-        <Button className="menu-btn">
+        <Button
+          className={isSidebarOpen ? "menu-btn open" : "menu-btn"}
+          onClick={handleMenuClick}
+        >
           <MenuIcon />
         </Button>
         <SearchBar

@@ -80,6 +80,10 @@ main {
   }
 }
 
+.open {
+  transform: rotate(90deg);
+}
+
 /* =====================
  *  HEADER
   ==========================*/
@@ -106,8 +110,10 @@ header {
 .menu-btn {
   background: none;
   color: #000;
-  padding: none;
+  padding: 0;
   width: max-content;
+
+  transition: transform ease 0.3s;
 }
 
 .header-search-bar {
@@ -187,6 +193,63 @@ header {
 /* 
  *  SIDE BAR
  */
+
+.side-bar {
+  grid-row: span 2;
+
+  display: none;
+  background-color: var(--secondary);
+  padding: var(--space-sm);
+  color: var(--primary);
+  font-weight: 700;
+}
+
+body:has(.open) .side-bar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+
+  position: absolute;
+  top: 4rem;
+  width: 250px;
+  padding-block-end: var(--space-lg);
+}
+
+.side-bar-title,
+.side-link {
+  display: flex;
+}
+
+.side-bar-title {
+  align-items: center;
+  gap: var(--space-xs);
+
+  margin: 0;
+}
+
+.side-bar-title > :first-child {
+  font-size: 3rem;
+}
+
+.side-nav ul {
+  display: grid;
+
+  margin: 0;
+  padding: 0;
+}
+
+.side-link {
+  gap: var(--space-sm);
+
+  color: var(--color-white);
+  padding-inline-start: var(--space-sm);
+  text-decoration: none;
+  font-size: 1.25rem;
+}
+
+.secondary-nav {
+  padding-block-start: var(--space-sm);
+}
 
 .navigation {
   display: grid;
@@ -293,6 +356,9 @@ header {
 }
 
 @container (width > 820px) {
+  header {
+    grid-template-columns: 1fr 1fr;
+  }
   .grid-span-2 {
     grid-column: span 1;
   }
@@ -313,5 +379,21 @@ header {
 
   .projects {
     grid-row: span 2;
+  }
+}
+
+@media (width > 1320px) {
+  #root {
+    grid-template-columns: 250px 1fr;
+  }
+
+  .side-bar {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+  }
+
+  .menu-btn {
+    display: none;
   }
 }
