@@ -95,7 +95,6 @@ header {
   gap: var(--space-sm);
 
   background-color: var(--primary);
-  min-width: fit-content;
   padding-block-start: var(--space-xs);
   padding-block-end: var(--space-sm);
   padding-inline: var(--space-md);
@@ -241,7 +240,7 @@ body:has(.open) .side-bar {
 .side-link {
   gap: var(--space-sm);
 
-  color: var(--color-white);
+  color: var(--primary);
   padding-inline-start: var(--space-sm);
   text-decoration: none;
   font-size: 1.25rem;
