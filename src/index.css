@@ -51,7 +51,7 @@ main {
 .avatar {
   border-radius: 50%;
   width: 4rem;
-  width: 4rem;
+  height: 4rem;
 }
 
 .search-bar {
@@ -134,7 +134,7 @@ header {
 .notification-btn {
   background: none;
   color: #000;
-  padding: none;
+  padding: 0;
   width: max-content;
 }
 
