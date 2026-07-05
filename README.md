@@ -1,16 +1,43 @@
-# React + Vite
+# Admin Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive admin dashboard built with React based on The Odin Project's Admin Dashboard design.
 
-Currently, two official plugins are available:
+## Table of contents
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- [Overview](#overview)
+  - [Features](#features)
+- [My process](#my-process)
+  - [Built with](#built-with)
+  - [What I learned](#what-i-learned)
+- [Author](#author)
 
-## React Compiler
+## Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Features
 
-## Expanding the ESLint configuration
+- Responsive dashboard layout
+- Collapsible sidebar
+- Project search
+- Reusable UI components
+- Data-driven UI using React props
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## My process
+
+### Built with
+
+- React
+- JavaScript (ES6+)
+- CSS Grid
+- Flexbox
+- CSS Custom Properties
+- Container Queries
+- Mobile-first workflow
+
+### What I learned
+
+- This project helped me gain a better understanding of React component composition and organizing applications into reusable UI and layout components.
+- I also practiced managing state, passing data through props, and building data-driven interfaces using arrays and the `map()` method.
+
+## Author
+
+- GitHub – [theOroszlan](https://github.com/theoroszlan)
