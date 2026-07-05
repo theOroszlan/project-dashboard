@@ -22,6 +22,8 @@
 
 #root {
   display: grid;
+
+  container-type: inline-size;
 }
 
 main {
@@ -85,11 +87,11 @@ main {
 header {
   display: grid;
   grid-template-columns: 2fr 1fr;
+  align-items: center;
   gap: var(--space-sm);
 
   background-color: var(--primary);
   min-width: fit-content;
-  /* width: 100%; */
   padding-block-start: var(--space-xs);
   padding-block-end: var(--space-sm);
   padding-inline: var(--space-md);
@@ -270,4 +272,28 @@ header {
 
 .trending-project-info > * {
   margin: 0;
+}
+
+@container (width > 820px) {
+  .grid-span-2 {
+    grid-column: span 1;
+  }
+
+  .profile-text {
+    display: inline;
+  }
+
+  .action-buttons {
+    justify-self: end;
+  }
+}
+
+@container (width > 1060px) {
+  main {
+    grid-template-columns: 1fr 280px;
+  }
+
+  .projects {
+    grid-row: span 2;
+  }
 }
