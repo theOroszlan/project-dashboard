@@ -13,11 +13,18 @@ import trendingProjects from "../data/trendingProjects";
 function Dashboard() {
   const [query, setQuery] = useState("");
 
+  const projectsToDisplay =
+    query.trim() === ""
+      ? projects
+      : projects.filter((project) =>
+          project.title.toLowerCase().includes(query.trim().toLowerCase()),
+        );
+
   return (
     <>
       <Header user={user} query={query} setQuery={setQuery} />
       <main>
-        <ProjectSection projects={projects} />
+        <ProjectSection projects={projectsToDisplay} />
         <AnnouncementsSection announcements={announcements} />
         <TrendingSection trendingProjects={trendingProjects} />
       </main>
