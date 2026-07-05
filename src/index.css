@@ -20,6 +20,19 @@
   --space-lg: 2rem;
 }
 
+#root {
+  display: grid;
+}
+
+main {
+  display: grid;
+  gap: var(--space-md);
+
+  background-color: #f1f5fa;
+  padding-inline: var(--space-lg);
+  padding-block-end: var(--space-sm);
+}
+
 .btn {
   background-color: var(--secondary);
   color: var(--primary);
@@ -206,8 +219,8 @@ header {
  * ANNOUNCEMENT
  */
 
-.announcements > h2 {
-  margin: 0;
+.announcements {
+  max-width: 420px;
 }
 
 .announcements-wrapper {
@@ -231,6 +244,9 @@ header {
 /* 
  * TRENDING PROJECTS
  */
+.trending {
+  max-width: 420px;
+}
 
 .trending-wrapper {
   display: grid;
