@@ -185,6 +185,24 @@ header {
 }
 
 /* 
+ *  SIDE BAR
+ */
+
+.navigation {
+  display: grid;
+  gap: var(--space-lg);
+}
+
+.nav-list {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.nav-list li {
+  list-style: none;
+}
+
+/* 
  *  PROJECTS
  */
 
