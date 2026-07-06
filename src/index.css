@@ -382,7 +382,7 @@ body:has(.open) .side-bar {
   }
 }
 
-@container (width > 1060px) {
+@container (width > 1320px) {
   main {
     grid-template-columns: 1fr 280px;
   }
@@ -392,7 +392,7 @@ body:has(.open) .side-bar {
   }
 }
 
-@media (width > 1320px) {
+@media (width > 1060px) {
   #root {
     grid-template-columns: 250px 1fr;
   }
